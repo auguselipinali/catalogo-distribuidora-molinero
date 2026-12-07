@@ -8041,5 +8041,29 @@ export const productosIniciales = [
   marca: "EMYNENT",
   nombre: "SECA ESMALTE ABRILLANTADOR DE UÑAS X 110 grs",
   imagen: rutaImagen("productos/marca-emynent.svg"),
+},
+{
+  id: 1218,
+  marca: "FRILAYP",
+  nombre: "MASCARA CAPILAR BIOTINA Y COLAGENO X 1 KG",
+  imagen: rutaImagen("productos/marca-frilayp.svg"),
+},
+{
+  id: 1219,
+  marca: "FRILAYP",
+  nombre: "MASCARA CAPILAR ACIDO HIALURONICO X 1 KG",
+  imagen: rutaImagen("productos/marca-frilayp.svg"),
+},
+{
+  id: 1220,
+  marca: "FRILAYP",
+  nombre: "MASCARA CAPILAR PISTACHO X 1 KG",
+  imagen: rutaImagen("productos/marca-frilayp.svg"),
+},
+{
+  id: 1221,
+  marca: "FRILAYP",
+  nombre: "MASCARA CAPILAR RULOS X 1 KG",
+  imagen: rutaImagen("productos/marca-frilayp.svg"),
 }
 ]
