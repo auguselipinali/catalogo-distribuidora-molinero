@@ -8723,5 +8723,29 @@ export const productosIniciales = [
   categoria: "OXIDANTES EN CREMA",
   nombre: "EMULSIÓN OXIDANTE EST. 40 VOL x 4800 ml",
   imagen: rutaImagen("productos/marca-nov.png"),
+},
+{
+  id: 1316,
+  marca: "FIDELITÉ",
+  nombre: "Miracle Retouch Rubio Claro",
+  imagen: rutaImagen("productos/marca-fidelite.png"),
+},
+{
+  id: 1317,
+  marca: "FIDELITÉ",
+  nombre: "Miracle Retouch Negro",
+  imagen: rutaImagen("productos/marca-fidelite.png"),
+},
+{
+  id: 1318,
+  marca: "FIDELITÉ",
+  nombre: "Miracle Retouch Castaño Claro",
+  imagen: rutaImagen("productos/marca-fidelite.png"),
+},
+{
+  id: 1319,
+  marca: "FIDELITÉ",
+  nombre: "Miracle Retouch Castaño Oscuro",
+  imagen: rutaImagen("productos/marca-fidelite.png"),
 }
 ]
