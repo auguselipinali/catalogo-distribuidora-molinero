@@ -5693,9 +5693,9 @@ export const productosIniciales = [
   },
   {
     id: 863,
-    marca: "DORCO",
+    marca: "VARIOS",
     nombre: "Filos Dorco",
-    imagen: rutaImagen("productos/marca-dorco.svg"),
+    imagen: rutaImagen("productos/marca-varios.svg"),
   },
   {
     id: 864,
