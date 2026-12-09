@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { jsPDF } from 'jspdf'
-import autoTable from 'jspdf-autotable'
+import 'jspdf-autotable'
 import { productosIniciales } from './products.js'
 import { DISTRIBUIDORA } from './config.js'
 
@@ -439,7 +439,7 @@ function App() {
     const totalProductos = carrito.length
 
     // Tabla de productos (sin superposiciones, con filas alternadas)
-    autoTable(doc, {
+    doc.autoTable({
       startY: yCliente + 50,
       head: [['Marca', 'Producto', 'Cant.']],
       body: carrito.map((item) => [item.marca, item.nombre, String(item.cantidad)]),
