@@ -5597,13 +5597,13 @@ export const productosIniciales = [
   {
     id: 848,
     marca: "VARIOS",
-    nombre: "Polvo decolorante x700g",
+    nombre: "Polvo decolorante blanco x700g",
     imagen: rutaImagen("productos/marca-varios.svg"),
   },
   {
     id: 849,
     marca: "VARIOS",
-    nombre: "Polvo decolorante x70g",
+    nombre: "Polvo decolorante blanco x70g",
     imagen: rutaImagen("productos/marca-varios.svg"),
   },
   {
@@ -8740,5 +8740,53 @@ export const productosIniciales = [
   marca: "FIDELITÉ",
   nombre: "Miracle Retouch Castaño Oscuro",
   imagen: rutaImagen("productos/marca-fidelite.png"),
+},
+{
+  id: 1320,
+  marca: "VARIOS",
+  nombre: "Polvo decolorante celeste x700g",
+  imagen: rutaImagen("productos/marca-varios.svg"),
+},
+{
+  id: 1321,
+  marca: "VARIOS",
+  nombre: "Polvo decolorante celeste x70g",
+  imagen: rutaImagen("productos/marca-varios.svg"),
+},
+{
+  id: 1322,
+  marca: "VARIOS",
+  nombre: "Gorro Tycel para claritos perforado",
+  imagen: rutaImagen("productos/marca-varios.svg"),
+},
+{
+  id: 1323,
+  marca: "FRILAYP",
+  nombre: "CREMA OXIDANTE 20 vol x 100 cc ALMENDRA - CAJA X 24 U",
+  imagen: rutaImagen("productos/marca-frilayp.svg"),
+},
+{
+  id: 1324,
+  marca: "FRILAYP",
+  nombre: "CREMA OXIDANTE 20 vol x 100 cc HIERBAS - CAJA X 24 U",
+  imagen: rutaImagen("productos/marca-frilayp.svg"),
+},
+{
+  id: 1325,
+  marca: "FRILAYP",
+  nombre: "CREMA OXIDANTE 30 vol x 100 cc ALMENDRA - CAJA X 24 U",
+  imagen: rutaImagen("productos/marca-frilayp.svg"),
+},
+{
+  id: 1326,
+  marca: "FRILAYP",
+  nombre: "CREMA OXIDANTE 30 vol x 100 cc HIERBAS - CAJA X 24 U",
+  imagen: rutaImagen("productos/marca-frilayp.svg"),
+},
+{
+  id: 1327,
+  marca: "FRILAYP",
+  nombre: "CREMA OXIDANTE 40 vol x 100 cc - CAJA X 24 U",
+  imagen: rutaImagen("productos/marca-frilayp.svg"),
 }
 ]
