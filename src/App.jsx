@@ -382,7 +382,7 @@ function App() {
     if (!validarPedido()) return null
 
     const doc = new jsPDF()
-    const fecha = new Date().toLocaleString('es-AR')
+    const fecha = new Date().toLocaleDateString('es-AR')
     const logo = await obtenerImagenBase64(DISTRIBUIDORA.logo)
 
     const COLOR_MARCA = [15, 23, 42] // slate-900 (color del sitio)
@@ -468,12 +468,12 @@ function App() {
       },
       margin: { top: 20, left: 14, right: 14, bottom: 22 },
       didDrawPage: () => {
-        // Pie de página: contacto + fecha
+        // Pie de página: contacto + fecha (sin WhatsApp ni hora)
         doc.setFont('helvetica', 'normal')
         doc.setFontSize(8)
         doc.setTextColor(...COLOR_SUAVE)
         doc.text(
-          `${DISTRIBUIDORA.nombre}  ·  WhatsApp: ${DISTRIBUIDORA.telefonoWhatsApp}  ·  ${DISTRIBUIDORA.direccion}`,
+          `${DISTRIBUIDORA.nombre}  ·  ${DISTRIBUIDORA.direccion}`,
           14,
           altoPagina - 10,
         )
