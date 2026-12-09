@@ -1,7 +1,21 @@
 import { useEffect, useMemo, useState } from 'react'
 import { jsPDF } from 'jspdf'
+import autoTable from 'jspdf-autotable'
 import { productosIniciales } from './products.js'
 import { DISTRIBUIDORA } from './config.js'
+
+const CARRITO_KEY = 'dm_carrito'
+const CLIENTE_KEY = 'dm_cliente'
+const CLIENTE_VACIO = { nombre: '', telefono: '', direccion: '', observacion: '' }
+
+function leerLocalStorage(clave, porDefecto) {
+  try {
+    const guardado = localStorage.getItem(clave)
+    return guardado ? JSON.parse(guardado) : porDefecto
+  } catch {
+    return porDefecto
+  }
+}
 
 const bannersPromocionales = [
   'banners/banner-general.png',
@@ -44,13 +58,11 @@ function rutaAsset(ruta) {
 function App() {
   const [busqueda, setBusqueda] = useState('')
   const [marcaSeleccionada, setMarcaSeleccionada] = useState('TODAS')
-  const [carrito, setCarrito] = useState([])
-  const [cliente, setCliente] = useState({
-    nombre: '',
-    telefono: '',
-    direccion: '',
-    observacion: '',
-  })
+  const [carrito, setCarrito] = useState(() => leerLocalStorage(CARRITO_KEY, []))
+  const [cliente, setCliente] = useState(() => ({
+    ...CLIENTE_VACIO,
+    ...leerLocalStorage(CLIENTE_KEY, CLIENTE_VACIO),
+  }))
   const [pedidoAbierto, setPedidoAbierto] = useState(false)
   const [bannerActual, setBannerActual] = useState(0)
   const [paginaActual, setPaginaActual] = useState(1)
@@ -62,6 +74,23 @@ function App() {
 
     return () => clearInterval(intervalo)
   }, [])
+
+  // Persistir carrito y datos del cliente para que no se pierdan al refrescar
+  useEffect(() => {
+    try {
+      localStorage.setItem(CARRITO_KEY, JSON.stringify(carrito))
+    } catch {
+      /* almacenamiento no disponible */
+    }
+  }, [carrito])
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(CLIENTE_KEY, JSON.stringify(cliente))
+    } catch {
+      /* almacenamiento no disponible */
+    }
+  }, [cliente])
 
   const marcas = useMemo(() => {
     const marcasUnicas = [...new Set(productosIniciales.map((producto) => producto.marca))]
@@ -173,12 +202,13 @@ function App() {
 
   function limpiarPedido() {
     setCarrito([])
-    setCliente({
-      nombre: '',
-      telefono: '',
-      direccion: '',
-      observacion: '',
-    })
+    setCliente({ ...CLIENTE_VACIO })
+    try {
+      localStorage.removeItem(CARRITO_KEY)
+      localStorage.removeItem(CLIENTE_KEY)
+    } catch {
+      /* almacenamiento no disponible */
+    }
   }
 
   function obtenerCantidadEnCarrito(id) {
@@ -355,60 +385,129 @@ function App() {
     const fecha = new Date().toLocaleString('es-AR')
     const logo = await obtenerImagenBase64(DISTRIBUIDORA.logo)
 
+    const COLOR_MARCA = [15, 23, 42] // slate-900 (color del sitio)
+    const COLOR_TEXTO = [51, 65, 85]
+    const COLOR_SUAVE = [100, 116, 139]
+    const anchoPagina = doc.internal.pageSize.getWidth()
+    const altoPagina = doc.internal.pageSize.getHeight()
+
+    // Barra superior de color
+    doc.setFillColor(...COLOR_MARCA)
+    doc.rect(0, 0, anchoPagina, 4, 'F')
+
     if (logo) {
-      doc.addImage(logo, 'JPEG', 14, 10, 24, 24)
+      doc.addImage(logo, 'JPEG', 14, 12, 22, 22)
     }
 
+    const xEncabezado = logo ? 42 : 14
     doc.setFont('helvetica', 'bold')
     doc.setFontSize(18)
-    doc.text(DISTRIBUIDORA.nombre, logo ? 44 : 14, 20)
+    doc.setTextColor(...COLOR_MARCA)
+    doc.text(DISTRIBUIDORA.nombre, xEncabezado, 21)
 
     doc.setFont('helvetica', 'normal')
-    doc.setFontSize(11)
-    doc.text(`Pedido generado: ${fecha}`, logo ? 44 : 14, 29)
-    doc.text(`Dirección: ${DISTRIBUIDORA.direccion}`, 14, 42)
-
-    doc.setFont('helvetica', 'bold')
-    doc.setFontSize(14)
-    doc.text('Datos del cliente', 14, 56)
-
-    doc.setFont('helvetica', 'normal')
-    doc.setFontSize(11)
-    doc.text(`Nombre: ${cliente.nombre || '-'}`, 14, 66)
-    doc.text(`Teléfono: ${cliente.telefono || '-'}`, 14, 73)
-    doc.text(`Dirección: ${cliente.direccion || '-'}`, 14, 80)
-    doc.text(`Observación: ${cliente.observacion || '-'}`, 14, 87)
-
-    doc.setFont('helvetica', 'bold')
-    doc.setFontSize(14)
-    doc.text('Productos solicitados', 14, 103)
-
-    let y = 115
-
     doc.setFontSize(10)
-    doc.text('Marca', 14, y)
-    doc.text('Producto', 48, y)
-    doc.text('Cantidad', 166, y)
-    y += 7
+    doc.setTextColor(...COLOR_SUAVE)
+    doc.text(`Pedido generado: ${fecha}`, xEncabezado, 28)
+    doc.text(DISTRIBUIDORA.direccion, xEncabezado, 34)
+
+    // Recuadro de datos del cliente
+    const yCliente = 44
+    doc.setDrawColor(226, 232, 240)
+    doc.setFillColor(248, 250, 252)
+    doc.roundedRect(14, yCliente, anchoPagina - 28, 32, 2, 2, 'FD')
+
+    doc.setFont('helvetica', 'bold')
+    doc.setFontSize(12)
+    doc.setTextColor(...COLOR_MARCA)
+    doc.text('Datos del cliente', 19, yCliente + 9)
 
     doc.setFont('helvetica', 'normal')
+    doc.setFontSize(10)
+    doc.setTextColor(...COLOR_TEXTO)
+    doc.text(`Nombre: ${cliente.nombre || '-'}`, 19, yCliente + 17)
+    doc.text(`Teléfono: ${cliente.telefono || '-'}`, 19, yCliente + 24)
+    doc.text(`Dirección: ${cliente.direccion || '-'}`, 110, yCliente + 17)
+    doc.text(`Observación: ${cliente.observacion || '-'}`, 110, yCliente + 24)
 
-    carrito.forEach((item) => {
-      const nombreLineas = doc.splitTextToSize(item.nombre, 105)
-      const alto = Math.max(7, nombreLineas.length * 5)
+    doc.setFont('helvetica', 'bold')
+    doc.setFontSize(13)
+    doc.setTextColor(...COLOR_MARCA)
+    doc.text('Productos solicitados', 14, yCliente + 44)
 
-      if (y + alto > 276) {
-        doc.addPage()
-        y = 20
-      }
+    const totalUnidades = carrito.reduce((total, item) => total + item.cantidad, 0)
+    const totalProductos = carrito.length
 
-      doc.setFont('helvetica', 'bold')
-      doc.text(item.marca, 14, y)
-      doc.setFont('helvetica', 'normal')
-      doc.text(nombreLineas, 48, y)
-      doc.text(String(item.cantidad), 172, y)
-      y += alto + 3
+    // Tabla de productos (sin superposiciones, con filas alternadas)
+    autoTable(doc, {
+      startY: yCliente + 50,
+      head: [['Marca', 'Producto', 'Cant.']],
+      body: carrito.map((item) => [item.marca, item.nombre, String(item.cantidad)]),
+      theme: 'striped',
+      styles: {
+        font: 'helvetica',
+        fontSize: 9,
+        cellPadding: 2.5,
+        valign: 'middle',
+        overflow: 'linebreak',
+        textColor: COLOR_TEXTO,
+        lineColor: [226, 232, 240],
+        lineWidth: 0.1,
+      },
+      headStyles: {
+        fillColor: COLOR_MARCA,
+        textColor: [255, 255, 255],
+        fontStyle: 'bold',
+        halign: 'left',
+      },
+      alternateRowStyles: { fillColor: [245, 247, 250] },
+      columnStyles: {
+        0: { cellWidth: 46, fontStyle: 'bold' },
+        1: { cellWidth: 'auto' },
+        2: { cellWidth: 18, halign: 'center' },
+      },
+      margin: { top: 20, left: 14, right: 14, bottom: 22 },
+      didDrawPage: () => {
+        // Pie de página: contacto + fecha
+        doc.setFont('helvetica', 'normal')
+        doc.setFontSize(8)
+        doc.setTextColor(...COLOR_SUAVE)
+        doc.text(
+          `${DISTRIBUIDORA.nombre}  ·  WhatsApp: ${DISTRIBUIDORA.telefonoWhatsApp}  ·  ${DISTRIBUIDORA.direccion}`,
+          14,
+          altoPagina - 10,
+        )
+        doc.text(fecha, 14, altoPagina - 6)
+      },
     })
+
+    // Totales al pie de la tabla
+    let yTotales = doc.lastAutoTable.finalY + 10
+    if (yTotales > altoPagina - 24) {
+      doc.addPage()
+      yTotales = 24
+    }
+    doc.setDrawColor(226, 232, 240)
+    doc.line(14, yTotales - 5, anchoPagina - 14, yTotales - 5)
+    doc.setFont('helvetica', 'bold')
+    doc.setFontSize(11)
+    doc.setTextColor(...COLOR_MARCA)
+    doc.text(`Total de unidades: ${totalUnidades}`, 14, yTotales)
+    doc.text(`Productos distintos: ${totalProductos}`, anchoPagina - 14, yTotales, {
+      align: 'right',
+    })
+
+    // Numeración "Página X de Y" en cada hoja
+    const totalPaginas = doc.getNumberOfPages()
+    for (let p = 1; p <= totalPaginas; p += 1) {
+      doc.setPage(p)
+      doc.setFont('helvetica', 'normal')
+      doc.setFontSize(8)
+      doc.setTextColor(...COLOR_SUAVE)
+      doc.text(`Página ${p} de ${totalPaginas}`, anchoPagina - 14, altoPagina - 6, {
+        align: 'right',
+      })
+    }
 
     return doc
   }
@@ -421,6 +520,9 @@ function App() {
 
     const nombreCliente = cliente.nombre.trim()
     doc.save(`pedido-${nombreCliente}.pdf`)
+
+    // El pedido ya se descargó: vaciar el carrito y los datos del cliente
+    limpiarPedido()
   }
 
   const renderPedidoContenido = () => (
