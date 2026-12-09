@@ -5163,9 +5163,21 @@ export const productosIniciales = [
     imagen: rutaImagen("productos/marca-frilayp.svg"),
   },
   {
+    id: 1323,
+    marca: "FRILAYP",
+    nombre: "CREMA OXIDANTE 20 vol x 100 cc ALMENDRA - CAJA X 24 U",
+    imagen: rutaImagen("productos/marca-frilayp.svg"),
+  },
+  {
     id: 776,
     marca: "FRILAYP",
     nombre: "CREMA OXIDANTE 20 vol x 100 cc HIERBAS",
+    imagen: rutaImagen("productos/marca-frilayp.svg"),
+  },
+  {
+    id: 1324,
+    marca: "FRILAYP",
+    nombre: "CREMA OXIDANTE 20 vol x 100 cc HIERBAS - CAJA X 24 U",
     imagen: rutaImagen("productos/marca-frilayp.svg"),
   },
   {
@@ -5205,9 +5217,21 @@ export const productosIniciales = [
     imagen: rutaImagen("productos/marca-frilayp.svg"),
   },
   {
+    id: 1325,
+    marca: "FRILAYP",
+    nombre: "CREMA OXIDANTE 30 vol x 100 cc ALMENDRA - CAJA X 24 U",
+    imagen: rutaImagen("productos/marca-frilayp.svg"),
+  },
+  {
     id: 783,
     marca: "FRILAYP",
     nombre: "CREMA OXIDANTE 30 vol x 100 cc HIERBAS",
+    imagen: rutaImagen("productos/marca-frilayp.svg"),
+  },
+  {
+    id: 1326,
+    marca: "FRILAYP",
+    nombre: "CREMA OXIDANTE 30 vol x 100 cc HIERBAS - CAJA X 24 U",
     imagen: rutaImagen("productos/marca-frilayp.svg"),
   },
   {
@@ -5244,6 +5268,12 @@ export const productosIniciales = [
     id: 789,
     marca: "FRILAYP",
     nombre: "CREMA OXIDANTE 40 vol x 100 cc",
+    imagen: rutaImagen("productos/marca-frilayp.svg"),
+  },
+  {
+    id: 1327,
+    marca: "FRILAYP",
+    nombre: "CREMA OXIDANTE 40 vol x 100 cc - CAJA X 24 U",
     imagen: rutaImagen("productos/marca-frilayp.svg"),
   },
   {
@@ -5382,6 +5412,12 @@ export const productosIniciales = [
     id: 812,
     marca: "FRILAYP",
     nombre: "REVELADOR x 100cc.",
+    imagen: rutaImagen("productos/marca-frilayp.svg"),
+  },
+  {
+    id: 1328,
+    marca: "FRILAYP",
+    nombre: "REVELADOR x 100cc. - CAJA X 24 U",
     imagen: rutaImagen("productos/marca-frilayp.svg"),
   },
   {
@@ -8758,35 +8794,5 @@ export const productosIniciales = [
   marca: "VARIOS",
   nombre: "Gorro Tycel para claritos perforado",
   imagen: rutaImagen("productos/marca-varios.svg"),
-},
-{
-  id: 1323,
-  marca: "FRILAYP",
-  nombre: "CREMA OXIDANTE 20 vol x 100 cc ALMENDRA - CAJA X 24 U",
-  imagen: rutaImagen("productos/marca-frilayp.svg"),
-},
-{
-  id: 1324,
-  marca: "FRILAYP",
-  nombre: "CREMA OXIDANTE 20 vol x 100 cc HIERBAS - CAJA X 24 U",
-  imagen: rutaImagen("productos/marca-frilayp.svg"),
-},
-{
-  id: 1325,
-  marca: "FRILAYP",
-  nombre: "CREMA OXIDANTE 30 vol x 100 cc ALMENDRA - CAJA X 24 U",
-  imagen: rutaImagen("productos/marca-frilayp.svg"),
-},
-{
-  id: 1326,
-  marca: "FRILAYP",
-  nombre: "CREMA OXIDANTE 30 vol x 100 cc HIERBAS - CAJA X 24 U",
-  imagen: rutaImagen("productos/marca-frilayp.svg"),
-},
-{
-  id: 1327,
-  marca: "FRILAYP",
-  nombre: "CREMA OXIDANTE 40 vol x 100 cc - CAJA X 24 U",
-  imagen: rutaImagen("productos/marca-frilayp.svg"),
 }
 ]
