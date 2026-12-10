@@ -23,7 +23,6 @@ const bannersPromocionales = [
   'banners/banner-frilayp.png',
   'banners/banner-marybosques.png',
   'banners/banner-primont.png',
-  'banners/banner-fithocolor-otowil.png',
   'banners/banner-tonaleg-dermogreen.png',
 ]
 
@@ -31,7 +30,6 @@ const marcasCarrusel = [
   { nombre: 'DERMOGREEN', logo: 'productos/marca-dermogreen.png' },
   { nombre: 'EMYNENT', logo: 'productos/marca-emynent.png' },
   { nombre: 'FIDELITÉ', logo: 'productos/marca-fidelite.png' },
-  { nombre: 'FITHOCOLOR', logo: 'productos/marca-fithocolor.png' },
   { nombre: 'FRILAYP', logo: 'productos/marca-frilayp.png' },
   { nombre: 'MABELL ROMMER', logo: 'productos/marca-mabell-rommer.png' },
   { nombre: 'MARY BOSQUES', logo: 'productos/marca-mary-bosques.png' },
@@ -258,10 +256,6 @@ function App() {
   function obtenerImagenProducto(producto) {
     if ((producto.id >= 77 && producto.id <= 173) || producto.id === 1106 || producto.id === 1107) {
       return rutaAsset('productos-reales/tinturas-colormaster.webp')
-    }
-
-    if (producto.id >= 186 && producto.id <= 242) {
-      return rutaAsset('productos-reales/tinturas-fithocolor.webp')
     }
 
     if (producto.id >= 243 && producto.id <= 261) {
