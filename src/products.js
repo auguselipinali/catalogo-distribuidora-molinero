@@ -5981,6 +5981,7 @@ export const productosIniciales = [
   nombre: "Polvo decolorante | Sobre x 15 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 972,
   marca: "OTOWIL",
@@ -5988,6 +5989,8 @@ export const productosIniciales = [
   nombre: "Polvo decolorante | Sobre x 30 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 973,
   marca: "OTOWIL",
@@ -5995,6 +5998,8 @@ export const productosIniciales = [
   nombre: "Polvo decolorante CIELO COLOR | Sobre x 30 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 974,
   marca: "OTOWIL",
@@ -6002,6 +6007,8 @@ export const productosIniciales = [
   nombre: "Polvo decolorante | Sobre x 70 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 975,
   marca: "OTOWIL",
@@ -6009,6 +6016,8 @@ export const productosIniciales = [
   nombre: "Polvo decolorante CIELO COLOR | Sobre x 70 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 976,
   marca: "OTOWIL",
@@ -6016,6 +6025,8 @@ export const productosIniciales = [
   nombre: "Polvo decolorante | Pote x 700 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 977,
   marca: "OTOWIL",
@@ -6023,6 +6034,8 @@ export const productosIniciales = [
   nombre: "Powerizer - Linea CIELO COLOR | Sobre x 10 grs",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 978,
   marca: "OTOWIL",
@@ -6030,6 +6043,8 @@ export const productosIniciales = [
   nombre: "Pastel Effect - Linea CIELO COLOR | Sobre x 10 grs",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 979,
   marca: "OTOWIL",
@@ -6037,6 +6052,7 @@ export const productosIniciales = [
   nombre: "Acid Cream - Linea CIELO COLOR | Sobre x 25 grs",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 980,
   marca: "OTOWIL",
@@ -6100,6 +6116,7 @@ export const productosIniciales = [
   nombre: "Puntitas Fashion - Crema Ácida | Sobre x 25 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 989,
   marca: "OTOWIL",
@@ -6107,6 +6124,8 @@ export const productosIniciales = [
   nombre: "Puntitas Fashion - Crema Ácida | Pote x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 990,
   marca: "OTOWIL",
@@ -6114,6 +6133,7 @@ export const productosIniciales = [
   nombre: "Puntitas Fashion - Crema Ácida | Doypack x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 991,
   marca: "OTOWIL",
@@ -6149,6 +6169,7 @@ export const productosIniciales = [
   nombre: "Socorro Capilar - All In One Spray Sin Enjuague x 180 ml - NUEVO",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 996,
   marca: "OTOWIL",
@@ -6156,6 +6177,8 @@ export const productosIniciales = [
   nombre: "Socorro Capilar 2 - Tratamiento Múltiple Acción con enjuague | Pote x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 997,
   marca: "OTOWIL",
@@ -6163,6 +6186,8 @@ export const productosIniciales = [
   nombre: "Spray Bifásico 12 en 1 - Tratamiento Multinutritivo | Frasco x 200ml",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 998,
   marca: "OTOWIL",
@@ -6170,6 +6195,8 @@ export const productosIniciales = [
   nombre: "Óleo Capilar 12 en 1 - Frasco x 30ml",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 999,
   marca: "OTOWIL",
@@ -6177,6 +6204,8 @@ export const productosIniciales = [
   nombre: "Crema para peinar – Hola Rulos – Pomo x 120 grs NUEVO",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1000,
   marca: "OTOWIL",
@@ -6184,6 +6213,7 @@ export const productosIniciales = [
   nombre: "Crema para peinar – Hola Lacios – Pomo x 120 grs NUEVO",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 1001,
   marca: "OTOWIL",
@@ -6191,6 +6221,7 @@ export const productosIniciales = [
   nombre: "Cera en barra | Tubo x 75 grs NUEVO",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1002,
   marca: "OTOWIL",
@@ -6198,6 +6229,8 @@ export const productosIniciales = [
   nombre: "10 GOAT 3 en 1 (Shampoo + Acondicionador + Gel de Ducha) | Sobre 10g | Estuche exhibidor 24u",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1003,
   marca: "OTOWIL",
@@ -6205,6 +6238,8 @@ export const productosIniciales = [
   nombre: "10 GOAT 3 en 1 (Shampoo + Acondicionador + Gel de Ducha) |Frasco 250g.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1004,
   marca: "OTOWIL",
@@ -6212,6 +6247,8 @@ export const productosIniciales = [
   nombre: "Shampoo Nutrición con Manteca de Karité | Sobre x 10 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1005,
   marca: "OTOWIL",
@@ -6219,6 +6256,8 @@ export const productosIniciales = [
   nombre: "Acondicionador Nutrición con Manteca de Karité | Sobre x 10 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1006,
   marca: "OTOWIL",
@@ -6226,6 +6265,8 @@ export const productosIniciales = [
   nombre: "Shampoo Restaurador | Sobre x 10 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1007,
   marca: "OTOWIL",
@@ -6233,6 +6274,7 @@ export const productosIniciales = [
   nombre: "Acondicionador Restaurador | Sobre x 10 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 1008,
   marca: "OTOWIL",
@@ -6240,6 +6282,7 @@ export const productosIniciales = [
   nombre: "Cicatrihair - Keratina y Argan | Sobre x 25 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1009,
   marca: "OTOWIL",
@@ -6247,6 +6290,7 @@ export const productosIniciales = [
   nombre: "Cicatrihair - Keratina y Argan | Pote x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 1010,
   marca: "OTOWIL",
@@ -6261,6 +6305,7 @@ export const productosIniciales = [
   nombre: "Cicatrihair - Keratina y Ácido Hialuronico | Sobre x 25 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1012,
   marca: "OTOWIL",
@@ -6268,6 +6313,7 @@ export const productosIniciales = [
   nombre: "Cicatrihair - Keratina y Ácido Hialuronico | Pote x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 1013,
   marca: "OTOWIL",
@@ -6282,6 +6328,7 @@ export const productosIniciales = [
   nombre: "Cicatrihair - Keratina y Macadamia | Sobre x 25 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1015,
   marca: "OTOWIL",
@@ -6289,6 +6336,7 @@ export const productosIniciales = [
   nombre: "Cicatrihair - Keratina y Macadamia | Pote x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 1016,
   marca: "OTOWIL",
@@ -6303,6 +6351,7 @@ export const productosIniciales = [
   nombre: "Keratina en Crema - Tratamiento Reparador | Sobre x 25 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1018,
   marca: "OTOWIL",
@@ -6310,6 +6359,7 @@ export const productosIniciales = [
   nombre: "Keratina en Crema - Tratamiento Reparador | Pote x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 1019,
   marca: "OTOWIL",
@@ -6317,6 +6367,7 @@ export const productosIniciales = [
   nombre: "Keratina en Crema - Tratamiento Reparador | Doypack x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1020,
   marca: "OTOWIL",
@@ -6324,6 +6375,8 @@ export const productosIniciales = [
   nombre: "Keratina en Crema - Shampoo Tratamiento Reparador | Frasco x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1021,
   marca: "OTOWIL",
@@ -6331,6 +6384,8 @@ export const productosIniciales = [
   nombre: "Keratina en Crema - Shampoo Tratamiento Reparador | Doypack x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1022,
   marca: "OTOWIL",
@@ -6338,6 +6393,8 @@ export const productosIniciales = [
   nombre: "Keratina en Crema - Acondicionador Tratamiento Reparador | Frasco x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1023,
   marca: "OTOWIL",
@@ -6345,6 +6402,7 @@ export const productosIniciales = [
   nombre: "Keratina en Crema - Acondicionador Tratamiento Reparador | Doypack x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 1024,
   marca: "OTOWIL",
@@ -6352,6 +6410,7 @@ export const productosIniciales = [
   nombre: "Dancy Nutri Curl Mascara Capilar con Enjuague| Sobre x 20 grs. - NUEVO",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1025,
   marca: "OTOWIL",
@@ -6359,6 +6418,7 @@ export const productosIniciales = [
   nombre: "Dancy Nutri Curl - Crema Para Peinar | Pomo x 150 grs. - NUEVO",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 1026,
   marca: "OTOWIL",
@@ -6366,6 +6426,7 @@ export const productosIniciales = [
   nombre: "Dancy Reparación Total Mascara Capilar con Enjuague|Sobre x 20 grs. - NUEVO",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1027,
   marca: "OTOWIL",
@@ -6373,6 +6434,8 @@ export const productosIniciales = [
   nombre: "Dancy Reparacion Total para cabellos con daño extremo |Pomo x 150 grs. - NUEVO",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1028,
   marca: "OTOWIL",
@@ -6380,6 +6443,8 @@ export const productosIniciales = [
   nombre: "Keratina Extra Acida sin enjuague | Sobre x 10 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1029,
   marca: "OTOWIL",
@@ -6387,6 +6452,8 @@ export const productosIniciales = [
   nombre: "Shampoo Extra Acido - Frasco x 250ml NUEVO",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1030,
   marca: "OTOWIL",
@@ -6394,6 +6461,7 @@ export const productosIniciales = [
   nombre: "Acondicionador Extra Acido - Frasco x 250ml NUEVO",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 1031,
   marca: "OTOWIL",
@@ -6422,6 +6490,7 @@ export const productosIniciales = [
   nombre: "Minuto Cero - Reparación capilar de uso diario | Sobre x 25 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1034,
   marca: "OTOWIL",
@@ -6429,6 +6498,7 @@ export const productosIniciales = [
   nombre: "Minuto Cero - Reparación capilar de uso diario | Pote x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 1035,
   marca: "OTOWIL",
@@ -6436,6 +6506,7 @@ export const productosIniciales = [
   nombre: "Minuto Cero - Reparación capilar de uso diario | Doypack x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1036,
   marca: "OTOWIL",
@@ -6443,6 +6514,8 @@ export const productosIniciales = [
   nombre: "Minuto Cero - Shampoo reparación capilar de uso diario | Frasco x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1037,
   marca: "OTOWIL",
@@ -6450,6 +6523,8 @@ export const productosIniciales = [
   nombre: "Minuto Cero - Acondicionador reparación capilar de uso diario | Frasco x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1038,
   marca: "OTOWIL",
@@ -6457,6 +6532,8 @@ export const productosIniciales = [
   nombre: "Mascara Capilar con Keratina & Argan I Pote x 250g",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1039,
   marca: "OTOWIL",
@@ -6464,6 +6541,8 @@ export const productosIniciales = [
   nombre: "Shampoo con Keratina & Argan I Frasco x 250ml",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1040,
   marca: "OTOWIL",
@@ -6471,6 +6550,8 @@ export const productosIniciales = [
   nombre: "Acondicionador con Keratina & Argan I Frasco x 250ml",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1041,
   marca: "OTOWIL",
@@ -6478,6 +6559,8 @@ export const productosIniciales = [
   nombre: "Crema Capilar de Argán & Keratina | Sobre x 25grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1042,
   marca: "OTOWIL",
@@ -6485,6 +6568,8 @@ export const productosIniciales = [
   nombre: "Crema Capilar de Argán & Keratina | Doypack x 250grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1043,
   marca: "OTOWIL",
@@ -6492,6 +6577,8 @@ export const productosIniciales = [
   nombre: "Crema Capilar de Argán & Keratina | Pote x 250grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1044,
   marca: "OTOWIL",
@@ -6499,6 +6586,8 @@ export const productosIniciales = [
   nombre: "Crema Capilar de Argán & Keratina | Shampoo x 410ml.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1045,
   marca: "OTOWIL",
@@ -6506,6 +6595,8 @@ export const productosIniciales = [
   nombre: "Crema Capilar de Argán & Keratina | Acondicionador x 410ml.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1046,
   marca: "OTOWIL",
@@ -6513,6 +6604,7 @@ export const productosIniciales = [
   nombre: "Oleo en Crema Aceite de Coco y Almendras | Sobre x 25grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 1047,
   marca: "OTOWIL",
@@ -6520,6 +6612,7 @@ export const productosIniciales = [
   nombre: "Oleo en Crema Aceite de Coco y Almendras | Doypack x 250grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1048,
   marca: "OTOWIL",
@@ -6527,6 +6620,8 @@ export const productosIniciales = [
   nombre: "Oleo en Crema Aceite de Coco y Almendras | Pote x 250grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1049,
   marca: "OTOWIL",
@@ -6534,6 +6629,8 @@ export const productosIniciales = [
   nombre: "Oleo en Crema Aceite de Coco y Almendras | Shampoo x 410ml.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1050,
   marca: "OTOWIL",
@@ -6541,6 +6638,7 @@ export const productosIniciales = [
   nombre: "Oleo en Crema Aceite de Coco y Almendras | Acondicionador x 410ml.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 1051,
   marca: "OTOWIL",
@@ -6548,6 +6646,7 @@ export const productosIniciales = [
   nombre: "Blonde Power Shampoo | Sobre x 10 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1052,
   marca: "OTOWIL",
@@ -6555,6 +6654,7 @@ export const productosIniciales = [
   nombre: "Blonde Power Shampoo | Frasco x 250ml",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 1053,
   marca: "OTOWIL",
@@ -6569,6 +6669,7 @@ export const productosIniciales = [
   nombre: "Blond Power Crema antiamarillos | Sachet 20g",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1055,
   marca: "OTOWIL",
@@ -6576,6 +6677,8 @@ export const productosIniciales = [
   nombre: "Blond Power Crema antiamarillos | Pomo 120g",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1056,
   marca: "OTOWIL",
@@ -6583,6 +6686,8 @@ export const productosIniciales = [
   nombre: "Rubio Poderoso - Spray Enrubiecedor | Frasco x 180ml",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1057,
   marca: "OTOWIL",
@@ -6590,6 +6695,8 @@ export const productosIniciales = [
   nombre: "Rubio Poderoso - Shampoo Iluminador | Frasco x 250ml",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1058,
   marca: "OTOWIL",
@@ -6597,6 +6704,8 @@ export const productosIniciales = [
   nombre: "Rubio Poderoso - Acondicionador Iluminador | Frasco x 250ml",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1059,
   marca: "OTOWIL",
@@ -6604,6 +6713,8 @@ export const productosIniciales = [
   nombre: "Rubio Poderoso - Máscara Capilar Enrubiecedora | Pote x 250grs",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1060,
   marca: "OTOWIL",
@@ -6611,6 +6722,8 @@ export const productosIniciales = [
   nombre: "Alisado Express - Shampoo Alisante | Sobre x 50 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1061,
   marca: "OTOWIL",
@@ -6618,6 +6731,7 @@ export const productosIniciales = [
   nombre: "Alisado Express - Crema Mantenimiento | Sobre x 50 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 1062,
   marca: "OTOWIL",
@@ -6632,6 +6746,7 @@ export const productosIniciales = [
   nombre: "Mielizate - Serum de Miel multireparador sin enjuague | Pomo x 120 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1064,
   marca: "OTOWIL",
@@ -6639,6 +6754,8 @@ export const productosIniciales = [
   nombre: "Mielizate - Shampoo Miel y Almendras | Frasco x 250grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1065,
   marca: "OTOWIL",
@@ -6646,6 +6763,8 @@ export const productosIniciales = [
   nombre: "Mielizate - Acondicionador Miel y Almendras | Frasco x 250grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1066,
   marca: "OTOWIL",
@@ -6653,6 +6772,7 @@ export const productosIniciales = [
   nombre: "Mielizate - Máscara capilar reparadora con enjuague El Poder de la Miel | Pote x 250grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 1067,
   marca: "OTOWIL",
@@ -6660,6 +6780,7 @@ export const productosIniciales = [
   nombre: "Efecto Extensiones - Mascara Capilar sin enjuague x 10 grs",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1068,
   marca: "OTOWIL",
@@ -6667,6 +6788,8 @@ export const productosIniciales = [
   nombre: "Efecto Extensiones - Mascara Capilar con enjuague x 25 grs",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1069,
   marca: "OTOWIL",
@@ -6674,6 +6797,8 @@ export const productosIniciales = [
   nombre: "Efecto Extensiones - Shampoo | Frasco x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1070,
   marca: "OTOWIL",
@@ -6681,6 +6806,8 @@ export const productosIniciales = [
   nombre: "Efecto Extensiones - Acondicionador | Frasco x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1071,
   marca: "OTOWIL",
@@ -6688,6 +6815,8 @@ export const productosIniciales = [
   nombre: "Efecto Extensiones - Tratamiento I Pote x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1072,
   marca: "OTOWIL",
@@ -6695,6 +6824,8 @@ export const productosIniciales = [
   nombre: "Efecto Extensiones - Tratamiento Sin Enjuague | Pomo x 150 grs",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1073,
   marca: "OTOWIL",
@@ -6702,6 +6833,8 @@ export const productosIniciales = [
   nombre: "Efecto Photoshop - Crema para peinar | Pomo x 150 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1074,
   marca: "OTOWIL",
@@ -6709,6 +6842,8 @@ export const productosIniciales = [
   nombre: "Efecto Photoshop - Cabello de revista en tu casa - Mascara con enjuague | Pote x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1075,
   marca: "OTOWIL",
@@ -6716,6 +6851,8 @@ export const productosIniciales = [
   nombre: "Anabolic Maxx - Mascara Capilar | Pote x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1076,
   marca: "OTOWIL",
@@ -6723,6 +6860,8 @@ export const productosIniciales = [
   nombre: "Anabolic Maxx - Shampoo |Frasco x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1077,
   marca: "OTOWIL",
@@ -6730,6 +6869,7 @@ export const productosIniciales = [
   nombre: "Anabolic Maxx - Acondicionador | Frasco x 250 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 1078,
   marca: "OTOWIL",
@@ -6737,6 +6877,7 @@ export const productosIniciales = [
   nombre: "Crece Pelo Tratamiento | Sachet 20grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1079,
   marca: "OTOWIL",
@@ -6744,6 +6885,8 @@ export const productosIniciales = [
   nombre: "Crece Pelo Tratamiento en Spray | Frasco 120ml",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1080,
   marca: "OTOWIL",
@@ -6751,6 +6894,8 @@ export const productosIniciales = [
   nombre: "Crece Pelo Crema de Tratamiento | Pote 250grs",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1081,
   marca: "OTOWIL",
@@ -6758,6 +6903,8 @@ export const productosIniciales = [
   nombre: "Crece Pelo Shampoo | Frasco 250grs",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1082,
   marca: "OTOWIL",
@@ -6765,6 +6912,7 @@ export const productosIniciales = [
   nombre: "Crece Pelo Acondicionador | Frasco 250grs",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 1083,
   marca: "OTOWIL",
@@ -6772,6 +6920,7 @@ export const productosIniciales = [
   nombre: "Espanta Piojos - Repelente para piojos | Frasco x 60 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1084,
   marca: "OTOWIL",
@@ -6779,6 +6928,8 @@ export const productosIniciales = [
   nombre: "Dr.Wil - Piojicida | Sobre x25g",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1085,
   marca: "OTOWIL",
@@ -6786,6 +6937,8 @@ export const productosIniciales = [
   nombre: "VitaSalud Dulces Sueños - Frasco x 60 un. NUEVO",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1086,
   marca: "OTOWIL",
@@ -6793,6 +6946,8 @@ export const productosIniciales = [
   nombre: "VitaSalud Curcumax - Frasco x 60 un. NUEVO",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1087,
   marca: "OTOWIL",
@@ -6800,6 +6955,8 @@ export const productosIniciales = [
   nombre: "VitaSalud Magensio Plus - Frasco x 60 un. NUEVO",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1088,
   marca: "OTOWIL",
@@ -6807,6 +6964,8 @@ export const productosIniciales = [
   nombre: "VitaSalud Antiage - Frasco x 60 un. NUEVO",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1089,
   marca: "OTOWIL",
@@ -6814,6 +6973,8 @@ export const productosIniciales = [
   nombre: "VitaSalud Inmuno Defense - Frasco x 60 un. NUEVO",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1090,
   marca: "OTOWIL",
@@ -6821,6 +6982,7 @@ export const productosIniciales = [
   nombre: "Vitasalud Beauty Collagen Frasco x 100 gr. NUEVO",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 1091,
   marca: "OTOWIL",
@@ -6849,6 +7011,7 @@ export const productosIniciales = [
   nombre: "Serum Facial IWoo Glow Hidratante - 30 ml",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1095,
   marca: "OTOWIL",
@@ -6856,6 +7019,8 @@ export const productosIniciales = [
   nombre: "Primer iluminador - IWoo Glow - 30 ml",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1096,
   marca: "OTOWIL",
@@ -6863,6 +7028,7 @@ export const productosIniciales = [
   nombre: "Primer Mate - IWoo Glow - 30 ml",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 1097,
   marca: "OTOWIL",
@@ -6870,6 +7036,7 @@ export const productosIniciales = [
   nombre: "Crema Facial IWoo Hidratante Glow - 50 ml.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1098,
   marca: "OTOWIL",
@@ -6877,6 +7044,8 @@ export const productosIniciales = [
   nombre: "Scrub de labios IWoo Menta - 10 grs",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1099,
   marca: "OTOWIL",
@@ -6884,6 +7053,8 @@ export const productosIniciales = [
   nombre: "Scrub de labios IWoo Frutilla - 10 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
 {
   id: 1100,
   marca: "OTOWIL",
@@ -6891,6 +7062,7 @@ export const productosIniciales = [
   nombre: "Scrub de labios IWoo Chocolate - 10 grs.",
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
+*/
 {
   id: 1101,
   marca: "MABELL ROMMER",
