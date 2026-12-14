@@ -6409,6 +6409,13 @@ export const productosIniciales = [
   imagen: rutaImagen("productos/marca-otowil.svg"),
 },
 {
+  id: 1329,
+  marca: "OTOWIL",
+  categoria: "COLLAGEN",
+  nombre: "Tratamiento en crema COLLAGEN + ROJO - Pote x 250g NUEVO",
+  imagen: rutaImagen("productos/marca-otowil.svg"),
+},
+{
   id: 1033,
   marca: "OTOWIL",
   categoria: "LINEA MINUTO CERO",
