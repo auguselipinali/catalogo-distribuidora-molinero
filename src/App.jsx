@@ -6,6 +6,9 @@ import { DISTRIBUIDORA } from './config.js'
 
 const CARRITO_KEY = 'dm_carrito'
 const CLIENTE_KEY = 'dm_cliente'
+const BUSQUEDA_KEY = 'dm_busqueda'
+const MARCA_KEY = 'dm_marca'
+const PAGINA_KEY = 'dm_pagina'
 const CLIENTE_VACIO = { nombre: '', telefono: '', direccion: '', observacion: '' }
 
 function leerLocalStorage(clave, porDefecto) {
@@ -54,8 +57,10 @@ function rutaAsset(ruta) {
 }
 
 function App() {
-  const [busqueda, setBusqueda] = useState('')
-  const [marcaSeleccionada, setMarcaSeleccionada] = useState('TODAS')
+  const [busqueda, setBusqueda] = useState(() => leerLocalStorage(BUSQUEDA_KEY, ''))
+  const [marcaSeleccionada, setMarcaSeleccionada] = useState(() =>
+    leerLocalStorage(MARCA_KEY, 'TODAS'),
+  )
   const [carrito, setCarrito] = useState(() => leerLocalStorage(CARRITO_KEY, []))
   const [cliente, setCliente] = useState(() => ({
     ...CLIENTE_VACIO,
@@ -63,7 +68,7 @@ function App() {
   }))
   const [pedidoAbierto, setPedidoAbierto] = useState(false)
   const [bannerActual, setBannerActual] = useState(0)
-  const [paginaActual, setPaginaActual] = useState(1)
+  const [paginaActual, setPaginaActual] = useState(() => leerLocalStorage(PAGINA_KEY, 1))
 
   useEffect(() => {
     const intervalo = setInterval(() => {
@@ -89,6 +94,24 @@ function App() {
       /* almacenamiento no disponible */
     }
   }, [cliente])
+
+  // Persistir la vista (busqueda, marca y pagina) para mantenerla al refrescar
+  useEffect(() => {
+    try {
+      localStorage.setItem(BUSQUEDA_KEY, JSON.stringify(busqueda))
+      localStorage.setItem(MARCA_KEY, JSON.stringify(marcaSeleccionada))
+      localStorage.setItem(PAGINA_KEY, JSON.stringify(paginaActual))
+    } catch {
+      /* almacenamiento no disponible */
+    }
+  }, [busqueda, marcaSeleccionada, paginaActual])
+
+  function volverAlInicio() {
+    setBusqueda('')
+    setMarcaSeleccionada('TODAS')
+    setPaginaActual(1)
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
 
   const marcas = useMemo(() => {
     const marcasUnicas = [...new Set(productosIniciales.map((producto) => producto.marca))]
@@ -601,11 +624,19 @@ function App() {
     <main className="app">
       <header className="hero">
         <div className="hero-brand">
-          <img className="logo" src={DISTRIBUIDORA.logo} alt={DISTRIBUIDORA.nombre} />
+          <img
+            className="logo"
+            src={DISTRIBUIDORA.logo}
+            alt={DISTRIBUIDORA.nombre}
+            style={{ cursor: 'pointer' }}
+            onClick={volverAlInicio}
+          />
 
           <div>
             <p className="eyebrow">Catálogo digital</p>
-            <h1>{DISTRIBUIDORA.nombre}</h1>
+            <h1 style={{ cursor: 'pointer' }} onClick={volverAlInicio}>
+              {DISTRIBUIDORA.nombre}
+            </h1>
             <p className="hero-text">Elegí productos, armá el pedido y envialo por WhatsApp.</p>
           </div>
         </div>
