@@ -309,6 +309,10 @@ function App() {
       return rutaAsset('productos-reales/acondicionador-frilayp-1100.webp')
     }
 
+    if (producto.id >= 1331 && producto.id <= 1393) {
+      return rutaAsset('productos-reales/tinturas-nov.webp')
+    }
+
     return rutaAsset(`productos-reales/${producto.id}.webp`)
   }
 
