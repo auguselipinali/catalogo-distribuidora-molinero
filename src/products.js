@@ -3920,6 +3920,7 @@ export const productosIniciales = [
     nombre: "TRATAMIENTO NUTRI REPARADORA x 500cc",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+/* SIN FOTO - comentado para reactivar a futuro
   {
     id: 647,
     marca: "PRIMONT PROFESSIONAL",
@@ -3927,6 +3928,7 @@ export const productosIniciales = [
     nombre: "CREMA OXIGENADA x 20 VOL. OXIPLUS x 900",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+*/
   {
     id: 648,
     marca: "PRIMONT PROFESSIONAL",
@@ -3976,6 +3978,7 @@ export const productosIniciales = [
     nombre: "NEUTRALIZANTE ECOLOGICO x 900",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+/* SIN FOTO - comentado para reactivar a futuro
   {
     id: 655,
     marca: "PRIMONT PROFESSIONAL",
@@ -3983,6 +3986,7 @@ export const productosIniciales = [
     nombre: "ACONDICIONADOR QUERATION x 1000cc",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+*/
   {
     id: 656,
     marca: "PRIMONT PROFESSIONAL",
@@ -3990,6 +3994,7 @@ export const productosIniciales = [
     nombre: "ACONDICIONADOR QUERATION x 400cc",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+/* SIN FOTO - comentado para reactivar a futuro
   {
     id: 657,
     marca: "PRIMONT PROFESSIONAL",
@@ -3997,6 +4002,7 @@ export const productosIniciales = [
     nombre: "SHAMPOO QUERATION x 1000cc",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+*/
   {
     id: 658,
     marca: "PRIMONT PROFESSIONAL",
@@ -4018,6 +4024,7 @@ export const productosIniciales = [
     nombre: "TRATAMIENTO QUERATION x 220cc",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+/* SIN FOTO - comentado para reactivar a futuro
   {
     id: 661,
     marca: "PRIMONT PROFESSIONAL",
@@ -4025,6 +4032,7 @@ export const productosIniciales = [
     nombre: "TRATAMIENTO QUERATION x 500cc",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+*/
   {
     id: 662,
     marca: "PRIMONT PROFESSIONAL",
@@ -4074,6 +4082,7 @@ export const productosIniciales = [
     nombre: "TRAVEL KIT SIGNATURE TRUFA NEGRA x 100",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+/* SIN FOTO - comentado para reactivar a futuro
   {
     id: 669,
     marca: "PRIMONT PROFESSIONAL",
@@ -4081,6 +4090,7 @@ export const productosIniciales = [
     nombre: "ACONDICIONADOR SILVER x 1000cc",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+*/
   {
     id: 670,
     marca: "PRIMONT PROFESSIONAL",
@@ -4088,6 +4098,7 @@ export const productosIniciales = [
     nombre: "ACONDICIONADOR SILVER x 350cc",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+/* SIN FOTO - comentado para reactivar a futuro
   {
     id: 671,
     marca: "PRIMONT PROFESSIONAL",
@@ -4095,6 +4106,7 @@ export const productosIniciales = [
     nombre: "SHAMPOO SILVER x 1000cc",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+*/
   {
     id: 672,
     marca: "PRIMONT PROFESSIONAL",
@@ -4109,6 +4121,7 @@ export const productosIniciales = [
     nombre: "TRATAMIENTO SILVER x 220cc",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+/* SIN FOTO - comentado para reactivar a futuro
   {
     id: 674,
     marca: "PRIMONT PROFESSIONAL",
@@ -4116,6 +4129,7 @@ export const productosIniciales = [
     nombre: "TRATAMIENTO SILVER x 500cc",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+*/
   {
     id: 675,
     marca: "PRIMONT PROFESSIONAL",
@@ -4123,6 +4137,7 @@ export const productosIniciales = [
     nombre: "TRATRAMIENTO SILVER x 20grs",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+/* SIN FOTO - comentado para reactivar a futuro
   {
     id: 677,
     marca: "PRIMONT PROFESSIONAL",
@@ -4130,6 +4145,7 @@ export const productosIniciales = [
     nombre: "ACONDICIONADOR SUPER ACIDO x 1000cc",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+*/
   {
     id: 678,
     marca: "PRIMONT PROFESSIONAL",
@@ -4137,6 +4153,7 @@ export const productosIniciales = [
     nombre: "ACONDICIONADOR SUPER ACIDO x 350cc",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+/* SIN FOTO - comentado para reactivar a futuro
   {
     id: 679,
     marca: "PRIMONT PROFESSIONAL",
@@ -4144,6 +4161,8 @@ export const productosIniciales = [
     nombre: "ACONDICIONADOR SUPER ACIDO x 5000cc",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+*/
+/* SIN FOTO - comentado para reactivar a futuro
   {
     id: 680,
     marca: "PRIMONT PROFESSIONAL",
@@ -4151,6 +4170,7 @@ export const productosIniciales = [
     nombre: "SHAMPOO SUPER ACIDO x 1000cc",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+*/
   {
     id: 681,
     marca: "PRIMONT PROFESSIONAL",
@@ -4158,6 +4178,7 @@ export const productosIniciales = [
     nombre: "SHAMPOO SUPER ACIDO x 350cc",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+/* SIN FOTO - comentado para reactivar a futuro
   {
     id: 682,
     marca: "PRIMONT PROFESSIONAL",
@@ -4165,6 +4186,7 @@ export const productosIniciales = [
     nombre: "SHAMPOO SUPER ACIDO x 5000cc",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+*/
   {
     id: 683,
     marca: "PRIMONT PROFESSIONAL",
@@ -4172,6 +4194,7 @@ export const productosIniciales = [
     nombre: "TRATAMIENTO ACIDO x 220cc",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+/* SIN FOTO - comentado para reactivar a futuro
   {
     id: 684,
     marca: "PRIMONT PROFESSIONAL",
@@ -4179,6 +4202,7 @@ export const productosIniciales = [
     nombre: "TRATAMIENTO ACIDO x 500cc",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+*/
   {
     id: 685,
     marca: "PRIMONT PROFESSIONAL",
@@ -4291,6 +4315,7 @@ export const productosIniciales = [
     nombre: "RULOS Y ONDAS (SOST.DE BUCLES) x 250",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+/* SIN FOTO - comentado para reactivar a futuro
   {
     id: 700,
     marca: "PRIMONT PROFESSIONAL",
@@ -4298,6 +4323,7 @@ export const productosIniciales = [
     nombre: "SPRAY ACONDICIONADOR x 440",
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
+*/
   {
     id: 701,
     marca: "PRIMONT PROFESSIONAL",
