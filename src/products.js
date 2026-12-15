@@ -4243,6 +4243,13 @@ export const productosIniciales = [
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
   {
+    id: 1330,
+    marca: "PRIMONT PROFESSIONAL",
+    categoria: "TOP FINISH",
+    nombre: "ACONDICIONADOR DESENREDANTE x 5000cc",
+    imagen: rutaImagen("productos/marca-primont-professional.svg"),
+  },
+  {
     id: 693,
     marca: "PRIMONT PROFESSIONAL",
     categoria: "TOP FINISH",
