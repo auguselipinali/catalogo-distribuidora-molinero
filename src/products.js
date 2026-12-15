@@ -4124,13 +4124,6 @@ export const productosIniciales = [
     imagen: rutaImagen("productos/marca-primont-professional.svg"),
   },
   {
-    id: 676,
-    marca: "PRIMONT PROFESSIONAL",
-    categoria: "SUAVE Y DESENR.",
-    nombre: "ACONDICIONADOR DESNREDANTE x 5000cc",
-    imagen: rutaImagen("productos/marca-primont-professional.svg"),
-  },
-  {
     id: 677,
     marca: "PRIMONT PROFESSIONAL",
     categoria: "SUPER ACIDO",
