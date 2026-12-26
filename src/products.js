@@ -4711,6 +4711,7 @@ export const productosIniciales = [
     nombre: "ACONDICIONADORES",
     imagen: rutaImagen("productos/marca-frilayp.svg"),
   }, */
+/* AGUAS OXIDANTES FRILAYP - comentadas, por ahora no se venden. Reactivar a futuro.
   {
     id: 763,
     marca: "FRILAYP",
@@ -4728,7 +4729,7 @@ export const productosIniciales = [
     marca: "FRILAYP",
     nombre: "AGUA OXIDANTE 40 vol x 920 cc",
     imagen: rutaImagen("productos/marca-frilayp.svg"),
-  },
+  }, */
 /*   {
     id: 766,
     marca: "FRILAYP",
